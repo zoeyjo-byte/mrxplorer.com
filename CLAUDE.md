@@ -35,6 +35,13 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-02 — Two practical assessments support coaching conversations
+
+- **Decision:** Restore `/quiz` as AI fluency/readiness and add `/business-acumen` for connecting insights to business strategy. Feature both in Free Tools, preserving the seven-item navigation and the existing Workflow Diagnostic.
+- **Why:** Help insights professionals identify practical development priorities and bring a concrete starting point to a conversation with Z.
+- **Constraint:** These are self-reported reflection tools, not validated tests or certifications. Each has eight questions across four dimensions, transparent scoring, and tailored next steps. Answers remain in page memory; no lead gate or answer submission. No booking calendar is configured, so booking CTAs use the existing email address to arrange time. Retired class content remains archived; checkout is untouched.
+- **Status:** Implemented for publication through the existing main-branch GitHub Pages build.
+
 ### 2026-11-19 — Standardized top navigation on every live page
 
 - **Decision:** Every published page carries the same seven-item top menu,
