@@ -32,3 +32,7 @@ The self-guided module names are suggested curriculum topics only. No actual cou
 ## Production verification: 2026-12-03 UTC
 
 The existing Netlify integration deployed automatically after main commit `21c48fc`. CORS preflight returned 204. Two clearly labeled synthetic completions were saved: the first returned `received: true, notificationSent: true`; replaying that UUID returned the existing receipt. The second, sent as a copy-only test to the owner's configured address, also returned `copySent: true`. Provider acceptance was verified; inbox/spam placement was not inspected. Synthetic records were labeled in the optional project answer and remain identifiable for owner cleanup.
+
+## Branded PDFs
+
+Both assessments use the shared asynchronous `assessment-pdf.mjs` renderer for browser downloads and emailed attachments. It embeds the existing wordmark and renamed font subsets, retains all profile and answer content, and renders separate profile/answer sections with colored headings and numbered answers. Dependencies and license notices are in `assets/vendor/`; fonts/logo are embedded data modules. Browser assets load on demand when generating a PDF. No font/CDN request sends respondent information to another service.

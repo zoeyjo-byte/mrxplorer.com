@@ -35,6 +35,13 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-03 — Brand assessment PDFs and simplify booking CTAs
+
+- **Decision:** Both assessments use a shared PDF renderer with the existing MRXplorer wordmark, purple/pink/yellow palette, embedded serif/sans typefaces, highlighted learning topics, numbered answers, repeated headers, page numbers, and a booking link in each footer. Remove the helper sentence beneath the website's booking button.
+- **Why:** Owner requested a readable, branded reference document rather than unformatted black-and-white text, and a cleaner booking CTA.
+- **Constraint:** Browser downloads and email attachments use the same renderer and complete report content. PDF assets and libraries are self-hosted and loaded on demand. Download errors are handled explicitly; anonymous-research and contact-consent behavior stay unchanged. Only the notification success notice is removed, not response collection.
+- **Status:** Profile/answer pages visually inspected; embedded fonts, pagination, long answers, browser downloads, copy-only consent, delivery retries, and email attachment generation checked. Publishing through existing Pages and Netlify integrations.
+
 ### 2026-12-03 — Remove owner-notification success messages from assessment results
 
 - **Decision:** Both assessments omit the “responses were received and Z was notified” success notice. Hide the delivery panel entirely after successful submission unless a PDF email was requested; in that case confirm only that PDF email.

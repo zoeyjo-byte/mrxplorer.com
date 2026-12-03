@@ -1,4 +1,4 @@
-import {makePdf} from './ai-fluency-model.mjs';
+import {makePdf} from './assessment-pdf.mjs';
 export {makePdf};
 export const VERSION = 'business-2026-12-03';
 export const EMAIL_ENDPOINT = 'https://class-checkout.netlify.app/api/business-acumen';
@@ -79,6 +79,6 @@ export function reportText(a) {
   const lines=['MRXplorer | Business acumen assessment',`Assessment version: ${VERSION}`,'Self-reported practices, not a validated test or certification.','No overall score. Access, remit, and numerical certainty are not measures of acumen.','','COACHING PROFILE'];
   for(const p of profile(a))lines.push('',p.area,p.observation,`Suggested learning topic: ${p.module}`,`Next step: ${p.next}`,...p.ask.map(s=>'Discuss: '+s));
   lines.push('','Suggested topics are a learning plan, not a claim that courses are available.','','YOUR ANSWERS');
-  for(const q of flow(a)){const v=a[q.id];if(v==null)continue;lines.push('',q.title,Array.isArray(v)?v.join('; '):v);if(a[q.id+':other'])lines.push(a[q.id+':other']);}
+  for(const q of flow(a)){const v=a[q.id];if(v==null)continue;lines.push('',q.title,Array.isArray(v)?v.map(item=>'- '+item).join('\n'):v);if(a[q.id+':other'])lines.push(a[q.id+':other']);}
   lines.push('','Book time with Z: zjohnson@mrxplorer.com');return lines.join('\n');
 }

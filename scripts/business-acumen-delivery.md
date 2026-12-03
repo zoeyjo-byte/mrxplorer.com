@@ -22,3 +22,7 @@ Run `node --test scripts/tests/*.test.mjs` before publishing. Verify Pages and N
 ## Production verification — 2026-12-03 UTC
 
 GitHub Pages run `47023355383` succeeded for source commit `d52fcd0`. Netlify production deploy `6b10d9b66b87d006546bb469` reported ready. The live preflight returned 204. A clearly labeled synthetic team/portfolio completion returned `received: true`, `notificationSent: true`, and `copySent: true` with the owner's configured address used for the copy-only PDF test. Replaying the submission returned the existing receipt. The synthetic record remains labeled in the optional project answer for owner cleanup; it is not a research respondent. Provider acceptance was verified; inbox placement was not inspected.
+
+## Branded PDFs
+
+Both assessments use the shared asynchronous `assessment-pdf.mjs` renderer for browser downloads and emailed attachments. It embeds the existing wordmark and renamed font subsets, retains all profile and answer content, and renders separate profile/answer sections with colored headings and numbered answers. Dependencies and license notices are in `assets/vendor/`; fonts/logo are embedded data modules. Browser assets load on demand when generating a PDF. No font/CDN request sends respondent information to another service.
