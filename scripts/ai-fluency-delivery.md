@@ -28,3 +28,7 @@ Only explicit contact consent stores a name/email with the record and includes t
 The browser always allows PDF download. If the endpoint is missing/unavailable it explicitly says delivery is unconfirmed; if stored but email failed it offers retry. No claim of email receipt is made from a network failure. When only a copy was requested, the browser keeps its address in page memory for a retry but it is lost on reload.
 
 The self-guided module names are suggested curriculum topics only. No actual course availability, pricing, or dates are implied.
+
+## Production verification: 2026-12-03 UTC
+
+The existing Netlify integration deployed automatically after main commit `21c48fc`. CORS preflight returned 204. Two clearly labeled synthetic completions were saved: the first returned `received: true, notificationSent: true`; replaying that UUID returned the existing receipt. The second, sent as a copy-only test to the owner's configured address, also returned `copySent: true`. Provider acceptance was verified; inbox/spam placement was not inspected. Synthetic records were labeled in the optional project answer and remain identifiable for owner cleanup.
