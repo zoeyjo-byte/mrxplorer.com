@@ -18,3 +18,7 @@ The existing Netlify checkout project automatically deploys `class-checkout/netl
 The response documents persist until the owner deletes them. Free-text prompts ask respondents not to include confidential or identifying information. Inspect accidental disclosures and delete records as needed. Keep synthetic verification submissions clearly labeled; do not count them as research responses.
 
 Run `node --test scripts/tests/*.test.mjs` before publishing. Verify Pages and Netlify deployment, the live CORS preflight, a clearly labeled completion, and PDF generation. A provider acknowledgment confirms email-service acceptance, not inbox delivery.
+
+## Production verification — 2026-12-03 UTC
+
+GitHub Pages run `47023355383` succeeded for source commit `d52fcd0`. Netlify production deploy `6b10d9b66b87d006546bb469` reported ready. The live preflight returned 204. A clearly labeled synthetic team/portfolio completion returned `received: true`, `notificationSent: true`, and `copySent: true` with the owner's configured address used for the copy-only PDF test. Replaying the submission returned the existing receipt. The synthetic record remains labeled in the optional project answer for owner cleanup; it is not a research respondent. Provider acceptance was verified; inbox placement was not inspected.
