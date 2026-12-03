@@ -35,6 +35,13 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-03 — Clarify anonymous research use in assessment notices
+
+- **Decision:** The opening explains that answers are captured anonymously unless visitors choose to share contact information at the end. The completion notice describes continued research on the state of skills in the insights industry, with contact details included only by consent.
+- **Why:** Owner requested clear research-purpose language and removal of the PDF/delivery-failure explanation from the sharing notice.
+- **Constraint:** This is a copy update. Existing optional contact consent, copy-only email handling, response collection, PDF generation, and delivery-error feedback remain in place.
+- **Status:** Updated for publication through the existing GitHub Pages workflow.
+
 ### 2026-12-03 — AI fluency assessment becomes a contextual coaching interview
 
 - **Decision:** Rename `/quiz` to “AI fluency assessment.” Add individual/team and self-employed/organization paths, usage and subscriptions, prompting, troubleshooting, verification, research-tool distinctions, workflow support, data boundaries, goals, and barriers. Non-users take a short monthly Basics-class interest path. Results are descriptive coaching profiles and learning topics, with complete answers downloadable as a PDF; no overall numerical score.
