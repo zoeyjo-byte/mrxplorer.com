@@ -26,3 +26,5 @@ GitHub Pages run `47023355383` succeeded for source commit `d52fcd0`. Netlify pr
 ## Branded PDFs
 
 Both assessments use the shared asynchronous `assessment-pdf.mjs` renderer for browser downloads and emailed attachments. It embeds the existing wordmark and renamed font subsets, retains all profile and answer content, and renders separate profile/answer sections with colored headings and numbered answers. Dependencies and license notices are in `assets/vendor/`; fonts/logo are embedded data modules. Browser assets load on demand when generating a PDF. No font/CDN request sends respondent information to another service.
+
+Branded-PDF deployment verification: source commit `e66bf02`, Pages run `47026577128`, Netlify deploy `6b10df6d76192421a81a76ec` succeeded. Browser downloads from both live assessments contained embedded MRXplorer Report fonts and the wordmark, with no anonymous notification-success banner or booking helper sentence. A clearly labeled synthetic branded-PDF completion returned `received`, `notificationSent`, and `copySent` true. This confirms email-service acceptance, not inbox placement.

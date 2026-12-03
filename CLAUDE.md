@@ -40,7 +40,7 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 - **Decision:** Both assessments use a shared PDF renderer with the existing MRXplorer wordmark, purple/pink/yellow palette, embedded serif/sans typefaces, highlighted learning topics, numbered answers, repeated headers, page numbers, and a booking link in each footer. Remove the helper sentence beneath the website's booking button.
 - **Why:** Owner requested a readable, branded reference document rather than unformatted black-and-white text, and a cleaner booking CTA.
 - **Constraint:** Browser downloads and email attachments use the same renderer and complete report content. PDF assets and libraries are self-hosted and loaded on demand. Download errors are handled explicitly; anonymous-research and contact-consent behavior stay unchanged. Only the notification success notice is removed, not response collection.
-- **Status:** Profile/answer pages visually inspected; embedded fonts, pagination, long answers, browser downloads, copy-only consent, delivery retries, and email attachment generation checked. Publishing through existing Pages and Netlify integrations.
+- **Status:** Published through existing Pages and Netlify integrations. Profile/answer pages visually inspected; embedded fonts, pagination, long answers, browser downloads, copy-only consent, delivery retries, and email attachment generation checked. Live downloads passed for both assessments; a labeled live branded-PDF test returned received/notificationSent/copySent. Inbox placement is not verified.
 
 ### 2026-12-03 — Remove owner-notification success messages from assessment results
 
