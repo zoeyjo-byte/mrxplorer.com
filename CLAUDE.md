@@ -35,6 +35,13 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-03 — Remove owner-notification success messages from assessment results
+
+- **Decision:** Both assessments omit the “responses were received and Z was notified” success notice. Hide the delivery panel entirely after successful submission unless a PDF email was requested; in that case confirm only that PDF email.
+- **Why:** Owner feedback: the notification notice can imply identifying information was shared even for anonymous respondents.
+- **Constraint:** Keep response collection, anonymous research disclosures, optional contact consent, and email behavior unchanged. Surface pending/failed delivery with retry and PDF download, without naming the owner in those messages.
+- **Status:** Updated for publication through the existing GitHub Pages workflow.
+
 ### 2026-12-03 — Rebuild business acumen around business context and recommendations
 
 - **Decision:** Replace the original scored `/business-acumen` quiz with a contextual individual/team interview based on the owner interview. Cover work setting/remit, business context, missing-information routes, evidence, access constraints, an ad-test or portfolio/TURF example, recommendation rationale, uncertainty, barriers, and priorities. Give a descriptive coaching profile and suggested learning topics, not a numerical score.
