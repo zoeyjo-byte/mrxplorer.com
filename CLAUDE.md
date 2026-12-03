@@ -35,6 +35,38 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-03 — About page repositioned around skill-gap coaching narrative
+
+- **Decision:** The About page narrative now leads with the owner's
+  positioning statement: helping insights professionals bridge skill gaps
+  with **coaching and training on AI, business understanding, and strategic
+  consulting**, backed by 20+ years building insights teams, senior
+  leadership roles in agencies and research technology firms, and constant
+  learning — plus the "safe space to explore and learn" passion statement.
+  Supporting biography (Microsoft, Course5/Ipsos, insights-tech background,
+  community roles, hobbies) follows in first person.
+- **Why:** The old page mixed third-person career listing with coaching
+  copy and read as scattered. Owner supplied new narrative copy to make the
+  page cohesive and to broaden the framing beyond AI-only coaching.
+- **Constraint:** Page meta description, Open Graph/Twitter descriptions,
+  and JSON-LD `Person`/`WebPage`/`ProfilePage` descriptions were updated to
+  match so AEO/social excerpts stay in sync with the visible narrative.
+  The "Why one-on-one coaching?" section echoes the same three skill areas
+  and safe-space framing. No nav, CTAs, or pricing changed.
+- **Status:** Applied to `about.html` on 2026-12-03.
+
+### 2026-12-03 — 1:1 coaching price reduced to $1,200/month
+
+- **Decision:** The one-on-one AI coaching offer is now **$1,200 USD
+  monthly** (was $1,500). The rest of the offer is unchanged: weekly
+  private 60-minute session, initial three-month engagement.
+- **Why:** Owner set a new price point for the coaching offer.
+- **Constraint:** Price appears in `index.html` (meta description, JSON-LD
+  `Service`/`Offer` schema, and the `#start` offer section), `llms.txt`,
+  and `experiments/coaching/index.html`; keep all of them in sync. Coaching
+  has no checkout integration, so there is no catalog entry to touch.
+- **Status:** Applied to all price mentions on 2026-12-03.
+
 ### 2026-12-03 — Brand assessment PDFs and simplify booking CTAs
 
 - **Decision:** Both assessments use a shared PDF renderer with the existing MRXplorer wordmark, purple/pink/yellow palette, embedded serif/sans typefaces, highlighted learning topics, numbered answers, repeated headers, page numbers, and a booking link in each footer. Remove the helper sentence beneath the website's booking button.
