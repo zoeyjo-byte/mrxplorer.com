@@ -35,6 +35,20 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-03 — AI fluency assessment becomes a contextual coaching interview
+
+- **Decision:** Rename `/quiz` to “AI fluency assessment.” Add individual/team and self-employed/organization paths, usage and subscriptions, prompting, troubleshooting, verification, research-tool distinctions, workflow support, data boundaries, goals, and barriers. Non-users take a short monthly Basics-class interest path. Results are descriptive coaching profiles and learning topics, with complete answers downloadable as a PDF; no overall numerical score.
+- **Why:** Tool access, usage frequency, personally building automations, and fluent judgment are different. The assessment should expose coaching starting points without rewarding subscription spend or penalizing reliance on organizational IT.
+- **Constraint:** Completed answers are disclosed as shared with MRXplorer. Name/email remain optional. Email-copy permission is distinct from permission for Z to contact someone about training/coaching. Copy-only addresses are used for delivery, omitted from owner notification and stored response records. No sensitive client/participant information is requested. The Basics path registers interest only: it adds no purchasable class, price, or schedule. Suggested learning modules are topics, not published courses.
+- **Status:** Frontend and PDF generation implemented. Response storage, owner notification, and optional PDF delivery implemented in the existing Netlify app using Blobs/Resend; this separate service requires a production deployment and its existing email configuration. Pages deployment alone does not activate the function. Delivery failures are surfaced with retry and PDF download available.
+
+### 2026-12-03 — Business-acumen redesign begins with an owner interview
+
+- **Decision:** Do not rewrite the business-acumen questions until the owner's meaning and coaching goals are established. The eventual assessment will support individual and team responses.
+- **Why:** Acumen means connecting research findings to strategy and commercial outcomes, beyond reporting a winning ad or TURF result. Owner identifies confidence translating findings into business implications as the biggest gap, alongside holding sales and other evidence together.
+- **Constraint:** Do not equate confident numerical sales-lift estimates with sound judgment. Explore assumptions, missing context, uncertainty, and brand-owner decisions. Existing questionnaire remains unchanged pending the interview.
+- **Status:** Interview in progress; owner has provided ad-test and TURF examples. Follow-up asks which coaching outcomes matter most and whether to cover client-side and agency/consulting contexts.
+
 ### 2026-12-02 — Two practical assessments support coaching conversations
 
 - **Decision:** Restore `/quiz` as AI fluency/readiness and add `/business-acumen` for connecting insights to business strategy. Feature both in Free Tools, preserving the seven-item navigation and the existing Workflow Diagnostic.
