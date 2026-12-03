@@ -7,3 +7,6 @@
   status = 200
 [functions."ai-fluency"]
   node_bundler = "esbuild"
+
+[functions."business-acumen"]
+  node_bundler = "esbuild"
