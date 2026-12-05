@@ -35,6 +35,27 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-05 — Set team development timelines and link to each team assessment
+
+- **Decision:** The team skills assessment takes four weeks, including surveys and individual conversations. Focused workshops are in person or virtual and run for at least four hours. Learning program design takes six weeks including the assessment, with delivery scheduled to fit the team.
+- **Why:** Teams can see how much time to set aside and choose the assessment that fits their goals.
+- **Constraint:** Teams links directly to each tool with the team path preselected. Fractional leadership uses the conversation call to action.
+- **Status:** Updated in the rebuild preview.
+
+### 2026-12-05 — Set a six-month timeline for fractional leadership
+
+- **Decision:** Present fractional leadership as a six-month engagement to establish a new insights team.
+- **Why:** The timeline makes it clear when team design, hiring, training and handoff happen.
+- **Constraint:** Months 1–2 cover discovery, team design, role descriptions, recruitment and onboarding plans. Months 3–4 cover first hires, onboarding, training and technology. Months 5–6 cover work processes, routines, documentation and handoff.
+- **Status:** Updated in the rebuild preview.
+
+### 2026-12-04 — Reposition around insights workforce development
+
+- **Decision:** Add fractional leadership, team development, individual coaching and a prelaunch class catalog. Individual coaching is $1,200/month for weekly one-hour sessions on a month-to-month basis. Arrange introductory conversations by email.
+- **Why:** Visitors need clear pathways for their own development, their team's skills, or hands-on insights leadership.
+- **Constraint:** Classes are coming soon, with self-guided delivery and open office hours planned. Collect interest without opening checkout or promising dates. Keep Pages hosting and use the existing Netlify Functions, Blobs and Resend stack for lead forms. Preserve assessment response handling and newsletter/article content.
+- **Status:** In preview. Production form delivery depends on deploying the site-interest function and verifying email delivery.
+
 ### 2026-12-03 — About page repositioned around skill-gap coaching narrative
 
 - **Decision:** The About page narrative now leads with the owner's

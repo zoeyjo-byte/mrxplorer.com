@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -163,39 +165,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Alegreya+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=11">
+  {% include rebuild-head.html %}
 </head>
 
 <body>
 
   <!-- ══ NAV ══════════════════════════════════════════════════ -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="MRXplorer home">
-        <img src="/assets/mrxplorer-logo-purple.png" alt="MRXplorer" class="nav-logo-img">
-      </a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-            <ul class="nav-links" id="navLinks" role="list">
-        <li><a href="/" class="nav-link">Home</a></li>
-        <li><a href="/about" class="nav-link">About</a></li>
-        <li><a href="/tools" class="nav-link">Free Tools</a></li>
-        <li><a href="/#how" class="nav-link">How Coaching Works</a></li>
-        <li>
-          <a href="/newsletter" class="nav-link nav-newsletter">
-            Newsletter
-          </a>
-        </li>
-        <li><a href="/articles" class="nav-link active">Articles</a></li>
-        <li><a href="/contact" class="nav-link">Contact</a></li>
-        <!-- Paused 2026-07-27 — Leaders track not for sale. See CLAUDE.md decision log. -->
-        <!-- <li><a href="/classes/leaders" class="nav-link">For Leaders</a></li> -->
-        <!-- Retired class readiness quiz; see preserved page in _archive/cohorts-2026-10-12. -->
-      </ul>
-    </div>
-  </nav>
+  {% include rebuild-header.html %}
 
   <!-- ══ ARTICLE HERO ══════════════════════════════════════════ -->
   <header class="page-hero" role="banner">
@@ -281,53 +257,12 @@
       </div>
     </section>
 
-  </main>
+
+  {% include rebuild-closing.html %}
+</main>
 
   <!-- ══ FOOTER ════════════════════════════════════════════════ -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <a href="/" class="nav-logo" aria-label="MRXplorer home">
-            <img src="/assets/mrxplorer-logo-white-text.png" alt="MRXplorer" class="nav-logo-img nav-logo-img-sm">
-          </a>
-          <p class="footer-tagline">One-on-one AI coaching for insights professionals.</p>
-        </div>
-        <nav class="footer-nav" aria-label="Footer navigation">
-          <ul role="list">
-            <li><a href="/">Home</a></li>
-            <li><a href="/about">About</a></li>
-            <li><a href="/#start">AI coaching</a></li>
-            <!-- Paused 2026-07-27 — Leaders track not for sale. See CLAUDE.md decision log. -->
-            <!-- <li><a href="/classes/leaders">For Leaders</a></li> -->
-            <li><a href="/articles">Articles</a></li>
-            <li><a href="/tools">Tools</a></li>
-            <li><a href="/contact">Contact</a></li>
-            <li><a href="/newsletter">Newsletter</a></li>
-          </ul>
-        </nav>
-        <div class="footer-contact">
-          <a href="mailto:zjohnson@mrxplorer.com">zjohnson@mrxplorer.com</a>
-          <a href="https://www.linkedin.com/in/zontziry/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-        <div class="footer-badges">
-          <a href="https://thegsba.org/" class="footer-badge" target="_blank" rel="noopener" aria-label="Proud Member of GSBA">
-            <img src="/Proud_Member_GSBA_150px.png" alt="Proud Member — GSBA" width="80" height="80" loading="lazy">
-          </a>
-          <a href="https://www.greenbook.org/insights/authors/z-johnson" class="footer-badge" target="_blank" rel="noopener" aria-label="Greenbook Featured Author 2025">
-            <img src="/Greenbook_2025_Author_150px.png" alt="Greenbook Featured Author 2025" width="80" height="80" loading="lazy">
-          </a>
-          <a href="https://www.nglcc.org/certification" class="footer-badge" target="_blank" rel="noopener" aria-label="NGLCC Certified LGBTBE">
-            <img src="/assets/LGBTBE_Certified_White_Rainbow.png" alt="NGLCC Certified LGBTBE" width="80" height="80" loading="lazy">
-          </a>
-        </div>
-      </div>
-      <div class="footer-base">
-        <span>© 2025 MRXplorer LLC</span>
-        <span>Built with intention, not a template.</span>
-      </div>
-    </div>
-  </footer>
+  {% include rebuild-footer.html %}
 
   <script src="/main.js"></script>
 </body>

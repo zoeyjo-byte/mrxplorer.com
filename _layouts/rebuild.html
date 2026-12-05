@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="https://www.mrxplorer.com{{ page.canonical }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="https://www.mrxplorer.com{{ page.canonical }}">
+  <meta property="og:image" content="https://www.mrxplorer.com/assets/mrxplorer-logo-social.png">
+  <link rel="icon" href="/assets/3-star-favicon.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB3GBL2RQ0"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js', new Date());gtag('config','G-TB3GBL2RQ0');</script>
+  {% include rebuild-head.html %}
+</head>
+<body class="mrx-page">
+  {% include rebuild-header.html %}
+  <main id="main" tabindex="-1">{{ content }}</main>
+  {% include rebuild-footer.html %}
+</body>
+</html>

@@ -1,6 +1,9 @@
+import { assessmentNextStep } from './assessment-next-step.mjs';
 import {VERSION,EMAIL_ENDPOINT,flow,isTeam,cleanAnswers,validAnswer,EXCLUSIVE,profile,priorityModule,reportText,makePdf} from './business-acumen-model.mjs';
 const root=document.querySelector('#fluency-app');
-let answers={},index=0,completed=false,busy=false,submission=null,receipt=null;
+const teamRequested = new URLSearchParams(location.search).get('respondent') === 'team';
+let answers = teamRequested ? { respondent: 'My team' } : {};
+let index=0,completed=false,busy=false,submission=null,receipt=null;
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;};
 const questions=()=>flow(answers);
 function change(q,value){answers[q.id]=value;answers=cleanAnswers(answers);}
@@ -44,6 +47,7 @@ for(const p of profile(answers)){const card=el('article',null,'result-card');car
 root.append(el('p',`Suggested starting topic: ${priorityModule(answers)}. These are recommended learning topics, not promises of currently available self-guided courses.`,'small'));
 const status=el('p',null,'fluency-disclosure');status.id='delivery-status';status.hidden=true;status.setAttribute('role','status');root.append(status);const retry=button('Retry sending responses',deliver);retry.id='delivery-retry';retry.hidden=true;root.append(retry);
 const actions=el('div',null,'fluency-actions'),downloadButton=button('Download answers & profile (PDF)',download,true);downloadButton.dataset.pdfDownload='true';actions.append(downloadButton,button('Print / save as PDF',()=>window.print()));root.append(actions);const pdfStatus=el('p',null,'fluency-error');pdfStatus.id='pdf-status';pdfStatus.hidden=true;pdfStatus.setAttribute('role','alert');root.append(pdfStatus);
+root.append(assessmentNextStep('business', 'business'));
 const cta=el('div',null,'results-cta');cta.id='start';cta.append(el('h3','Connect your next finding to a business decision'),el('p','Bring a project, a question about the business context, or a recommendation you want to think through.'));
 const link=el('a','Book time with Z','button');const subject='Discuss my business acumen profile';link.href=`mailto:zjohnson@mrxplorer.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent('Hi Z,\n\nI would like to discuss '+('business acumen training or coaching. My priority is: '+(answers.priority||''))+ '\n\nI can attach my downloaded assessment PDF.\n')}`;cta.append(link);root.append(cta);
 const details=el('details');details.append(el('summary','Your complete answers'));answerList(details);root.append(details);

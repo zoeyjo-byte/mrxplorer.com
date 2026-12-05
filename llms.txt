@@ -1,9 +1,12 @@
 # MRXplorer
 
-> MRXplorer offers personalized, one-on-one AI coaching for insights professionals at every level of AI comfort and fluency. Work with Z Johnson, a 2026 Insight250 winner with more than 20 years in insights. Coaching costs $1,200 USD per month, with one private 60-minute session each week and an initial three-month engagement.
+> MRXplorer provides fractional insights leadership, team training, and individual coaching on AI, business acumen, relationships, and strategic thinking. Work with Z Johnson, a 2026 Insight250 winner with more than 20 years in insights. Coaching costs $1,200 USD per month, with one private 60-minute session each week on a month-to-month basis.
 
 ## Coaching
-- [AI coaching with Z](https://www.mrxplorer.com/#start): goals, scope, pricing, and introductory conversation
+- [Fractional Head of Insights](https://www.mrxplorer.com/fractional)
+- [Team development](https://www.mrxplorer.com/teams)
+- [Classes and waitlist](https://www.mrxplorer.com/classes/)
+- [Individual coaching with Z](https://www.mrxplorer.com/coaching): goals, scope, pricing, and introductory conversation
 
 ## About
 - [About Z Johnson](https://www.mrxplorer.com/about): coach background — Microsoft research director, Ipsos, Course5, insights-tech leadership

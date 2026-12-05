@@ -10,3 +10,6 @@
 
 [functions."business-acumen"]
   node_bundler = "esbuild"
+
+[functions."site-interest"]
+  node_bundler = "esbuild"

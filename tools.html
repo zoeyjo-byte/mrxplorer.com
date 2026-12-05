@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,7 +15,7 @@
   <meta property="og:url" content="https://www.mrxplorer.com/tools" />
 
   <!-- Canonical -->
-  <link rel="canonical" href="https://www.mrxplorer.com/tools" />
+  <link rel="canonical" href="https://www.mrxplorer.com/tools.html" />
 
   <link rel="icon" type="image/svg+xml" href="/assets/3-star-favicon.svg" />
 <!-- Twitter -->
@@ -137,7 +139,7 @@
     }
 
     /* ── NAV ── */
-    nav {
+    nav.legacy-nav {
       background: var(--white);
       border-bottom: 1px solid #e8e8e8;
       padding: 1rem 2rem;
@@ -421,7 +423,7 @@
     .btn-secondary:hover { background: var(--navy); color: var(--white); }
 
     /* ── FOOTER ── */
-    footer {
+    footer.legacy-footer {
       background: var(--navy);
       color: rgba(255,255,255,0.7);
       padding: 3rem 2rem 2rem;
@@ -472,37 +474,23 @@
     }
   </style>
   <link rel="stylesheet" href="/style.css?v=11" />
+  {% include rebuild-head.html %}
 </head>
 <body class="site-page page-tools">
 
   <!-- NAV -->
-  <nav>
-    <a class="logo-link" href="https://www.mrxplorer.com/">
-      <img src="/assets/mrxplorer-logo-purple.png" alt="MRXplorer" />
-    </a>
-    <ul>
-      <li><a href="https://www.mrxplorer.com/">Home</a></li>
-      <li><a href="https://www.mrxplorer.com/about">About</a></li>
-      <li><a href="https://www.mrxplorer.com/tools" class="active">Free Tools</a></li>
-      <li><a href="/#how">How Coaching Works</a></li>
-      <li><a href="https://www.mrxplorer.com/newsletter">Newsletter</a></li>
-      <li><a href="https://www.mrxplorer.com/articles">Articles</a></li>
-      <li><a href="https://www.mrxplorer.com/contact">Contact</a></li>
-      <!-- Paused 2026-07-27 — Leaders track not for sale. See CLAUDE.md decision log. -->
-      <!-- <li><a href="/classes/leaders">For Leaders</a></li> -->
-    </ul>
-  </nav>
+  {% include rebuild-header.html %}
 
   <main id="main">
   <!-- PAGE HEADER -->
   <header class="page-header">
     <span class="eyebrow">Free Tools</span>
-    <h1>Tools built for <em>research teams.</em></h1>
-    <p>Practical, free tools from MRXplorer. No login required.</p>
+    <h1>Find your starting point.</h1>
+    <p>Free assessments and tools for insights professionals. Explore where you are today and choose what to learn next.</p>
   </header>
 
   <!-- TOOLS GRID -->
-  <section class="tools-section">
+  <section class="tools-section" id="team-assessments">
     <p class="section-label">Free assessments &amp; diagnostic</p>
     <h2>Find a useful next step for your work.</h2>
     <p class="tools-intro">
@@ -528,6 +516,7 @@
         <p>
           Takes 8–12 minutes per workflow. At the end, Z reviews your results before a free 30-minute training consultation.
         </p>
+        <p><a href="/contact">Want to bring AI into your workflow with support? Let's talk.</a></p>
         <div class="tool-what">
           <span>Works for both existing workflows and wishlist workflows</span>
           <span>Covers solo practitioners and teams of any size</span>
@@ -558,39 +547,11 @@
     </div>
   </section>
 
-  </main>
+
+  {% include rebuild-closing.html %}
+</main>
   <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <a href="https://www.mrxplorer.com/">
-          <img class="footer-logo" src="https://www.mrxplorer.com/assets/mrxplorer-logo-white-text.png" alt="MRXplorer" />
-        </a>
-        <p class="tagline">One-on-one AI coaching for insights professionals.</p>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="https://www.mrxplorer.com/">Home</a></li>
-          <li><a href="https://www.mrxplorer.com/about">About</a></li>
-          <li><a href="/#start">AI coaching</a></li>
-      <!-- Paused 2026-07-27 — Leaders track not for sale. See CLAUDE.md decision log. -->
-      <!-- <li><a href="/classes/leaders">For Leaders</a></li> -->
-          <li><a href="https://www.mrxplorer.com/tools">Tools</a></li>
-          <li><a href="https://www.mrxplorer.com/articles">Articles</a></li>
-          <li><a href="https://www.mrxplorer.com/contact">Contact</a></li>
-          <li><a href="https://www.mrxplorer.com/newsletter">Newsletter</a></li>
-        </ul>
-      </nav>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2025 MRXplorer LLC &nbsp;·&nbsp; Built with intention, not a template. &nbsp;·&nbsp; <a href="mailto:zjohnson@mrxplorer.com" style="color:rgba(255,255,255,0.45); text-decoration:none;">zjohnson@mrxplorer.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/zontziry/" style="color:rgba(255,255,255,0.45); text-decoration:none;">LinkedIn</a></p>
-      <div class="footer-badges">
-        <a href="https://thegsba.org/"><img src="https://www.mrxplorer.com/Proud_Member_GSBA_150px.png" alt="Proud Member — GSBA" /></a>
-        <a href="https://www.greenbook.org/insights/authors/z-johnson"><img src="https://www.mrxplorer.com/Greenbook_2025_Author_150px.png" alt="Greenbook Featured Author 2025" /></a>
-        <a href="https://www.nglcc.org/certification"><img src="https://www.mrxplorer.com/assets/LGBTBE_Certified_White_Rainbow.png" alt="NGLCC Certified LGBTBE" /></a>
-      </div>
-    </div>
-  </footer>
+  {% include rebuild-footer.html %}
 
 </body>
 </html>

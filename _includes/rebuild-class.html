@@ -1,0 +1,30 @@
+<section class="mrx-section mrx-hero"><div class="mrx-width">
+  <p class="mrx-kicker">{{ page.pathway | escape }} · CLASS</p>
+  <h1>{{ page.class_title | escape }}</h1>
+  <p>Coming soon</p>
+  {% if page.intro %}<p>{{ page.intro | escape }}</p>
+  <p>Self-guided, with open office hours planned.</p>{% endif %}
+</div></section>
+<section class="mrx-section mrx-tint"><div class="mrx-width">
+  <h2>Notify me</h2>
+  <p>I’ll email you when this class opens.</p>
+  <form class="mrx-form" method="post" data-form="class-notify" data-class="{{ page.class_slug | escape }}" data-topic="{{ page.topic | escape }}">
+    <label class="mrx-field">Email<input name="email" type="email" maxlength="320" required autocomplete="email"></label>
+    <p>Topic: {{ page.pathway | escape }}</p>
+    <label class="mrx-honeypot" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
+    <button class="mrx-btn" type="submit" disabled>Notify me when this class opens</button>
+    <p class="mrx-status" role="status" tabindex="-1"></p>
+    <noscript><p>Please email <a href="mailto:zjohnson@mrxplorer.com">zjohnson@mrxplorer.com</a> to get in touch.</p></noscript>
+  </form>
+</div></section>
+<section class="mrx-section"><div class="mrx-width">
+  <h2>Related classes</h2>
+  <div class="mrx-grid cols-2">
+    <article class="mrx-card"><h3>{{ page.related_one_title | escape }}</h3><p>Coming soon</p><a href="{{ page.related_one_url | escape }}">Explore the class →</a></article>
+    <article class="mrx-card"><h3>{{ page.related_two_title | escape }}</h3><p>Coming soon</p><a href="{{ page.related_two_url | escape }}">Explore the class →</a></article>
+  </div>
+</div></section>
+<section class="mrx-section mrx-closing"><div class="mrx-width">
+  <h2>Want help applying this at work? Let's talk.</h2>
+  <a class="mrx-btn" href="/contact" data-event="schedule_click">Schedule a conversation</a>
+</div></section>
