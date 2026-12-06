@@ -35,6 +35,13 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-06 – Consolidate the class catalog and collect waiting-list interest
+
+- **Decision:** Offer 12 planned classes and one business acumen pathway hub. The five retired class URLs are removed without redirects.
+- **Why:** Waiting-list submissions show demand for individual classes and help decide which to prioritize.
+- **Constraint:** AI Foundations self-guided access will cost $125 USD once, with a weekly open office hour. Collect waiting-list interest before listing dates or accepting payment. Fractional insights leadership starts at $10,000 USD per month.
+- **Status:** Prepared for copy review and publication.
+
 ### 2026-12-05 — Set team development timelines and link to each team assessment
 
 - **Decision:** The team skills assessment takes four weeks, including surveys and individual conversations. Focused workshops are in person or virtual and run for at least four hours. Learning program design takes six weeks including the assessment, with delivery scheduled to fit the team.

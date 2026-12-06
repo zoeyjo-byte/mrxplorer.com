@@ -130,46 +130,6 @@ function formatDate(isoDate) {
 
 // AEO crawlers fetch one page at a time and cannot resolve @id references
 // defined on other pages, so these entity nodes are inlined into every graph.
-const webSiteNode = {
-  '@type': 'WebSite',
-  '@id': `${site}/#website`,
-  url: site,
-  name: 'MRXplorer',
-  description: 'One-on-one AI coaching for insights professionals.',
-  publisher: { '@id': `${site}/#organization` },
-};
-
-const organizationNode = {
-  '@type': 'Organization',
-  '@id': `${site}/#organization`,
-  name: 'MRXplorer LLC',
-  url: site,
-  logo: {
-    '@type': 'ImageObject',
-    url: `${site}/assets/mrxplorer-logo.png`,
-    width: 1466,
-    height: 442,
-  },
-  sameAs: [
-    'https://www.linkedin.com/in/zontziry/',
-    'https://ainewsandmrx.mrxplorer.com',
-  ],
-};
-
-const personNode = {
-  '@type': 'Person',
-  '@id': `${site}/#z-johnson`,
-  name: 'Z Johnson',
-  jobTitle: 'Founder and Principal',
-  description: 'One-on-one AI coach for insights professionals. 2026 Insight250 winner with more than 20 years in insights. Founder of MRXplorer LLC.',
-  url: `${site}/about`,
-  sameAs: [
-    'https://www.linkedin.com/in/zontziry/',
-    'https://ainewsandmrx.mrxplorer.com',
-  ],
-  worksFor: { '@id': `${site}/#organization` },
-};
-
 function articleSchema(article) {
   const url = `${site}/articles/${article.slug}`;
   return {
@@ -182,7 +142,7 @@ function articleSchema(article) {
         name: article.title,
         description: article.description,
         isPartOf: { '@id': `${site}/#website` },
-        about: { '@id': `${site}/#organization` },
+        about: { '@id': `${site}/#org` },
         datePublished: article.datePublished,
         dateModified: article.dateModified,
         breadcrumb: { '@id': `${url}#breadcrumb` },
@@ -202,8 +162,8 @@ function articleSchema(article) {
         mainEntityOfPage: { '@id': `${url}#webpage` },
         headline: article.title,
         description: article.description,
-        author: { '@id': `${site}/#z-johnson` },
-        publisher: { '@id': `${site}/#organization` },
+        author: { '@id': `${site}/#z` },
+        publisher: { '@id': `${site}/#org` },
         datePublished: article.datePublished,
         dateModified: article.dateModified,
         image: {
@@ -213,9 +173,6 @@ function articleSchema(article) {
           height: 630,
         },
       },
-      webSiteNode,
-      organizationNode,
-      personNode,
     ],
   };
 }
@@ -280,11 +237,11 @@ function indexSchema() {
         '@type': 'CollectionPage',
         '@id': `${url}#webpage`,
         url,
-        name: 'Articles — MRXplorer | AI for Market Researchers',
+        name: 'Articles – MRXplorer | AI for Market Researchers',
         description: 'Practical articles on AI for market research: prompt engineering, AI governance, workflow automation, and how research teams are using AI in 2026.',
         isPartOf: { '@id': `${site}/#website` },
-        about: { '@id': `${site}/#organization` },
-        author: { '@id': `${site}/#z-johnson` },
+        about: { '@id': `${site}/#org` },
+        author: { '@id': `${site}/#z` },
         datePublished: firstPublished,
         dateModified: lastUpdated,
         breadcrumb: { '@id': `${url}#breadcrumb` },
@@ -310,9 +267,6 @@ function indexSchema() {
           url: `${site}/articles/${article.slug}`,
         })),
       },
-      webSiteNode,
-      organizationNode,
-      personNode,
     ],
   };
 }

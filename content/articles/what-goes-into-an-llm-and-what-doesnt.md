@@ -1,10 +1,10 @@
 ---
-title: What Goes Into an LLM — and What Doesn't
+title: What Goes Into an LLM – and What Doesn't
 slug: what-goes-into-an-llm-and-what-doesnt
 description: A practical guide to what data enters large language models, how privacy toggles work, what you should never upload, and why enterprise accounts aren't automatically safe.
-teaser: Practical data privacy for researchers — toggles, PII, and enterprise gotchas.
+teaser: Practical data privacy for researchers – toggles, PII, and enterprise gotchas.
 datePublished: 2026-07-22
-dateModified: 2026-07-22
+dateModified: 2026-12-06
 order: 6
 ---
 
@@ -18,7 +18,7 @@ Turnaround times keep shrinking. You're juggling three projects at once. Nobody 
 
 Every major LLM platform has a privacy toggle buried in its settings. And by default, it's probably set to the wrong position.
 
-A 2025 analysis of six major AI developers — including OpenAI, Anthropic, Google, and others — found that all six train on user chat data by default (arXiv, September 2025). That means unless you've actively gone into settings and turned something off, your prompts, your uploaded files, and your project context may all be feeding back into the model.
+A 2025 analysis of six major AI developers – including OpenAI, Anthropic, Google, and others – found that all six train on user chat data by default (arXiv, September 2025). That means unless you've actively gone into settings and turned something off, your prompts, your uploaded files, and your project context may all be feeding back into the model.
 
 The fix takes about thirty seconds:
 
@@ -32,11 +32,11 @@ Copilot: Privacy settings → toggle off model training
 
 Do this once per account. Do it now, before the next project lands.
 
-The FTC has been explicit about this: companies that promise not to use customer data for training — then do it anyway, even through workarounds — may face enforcement action (FTC, January 2024). But enforcement doesn't undo the data that's already been absorbed. The toggle is your first and best line of defense.
+The FTC has been explicit about this: companies that promise not to use customer data for training – then do it anyway, even through workarounds – may face enforcement action (FTC, January 2024). But enforcement doesn't undo the data that's already been absorbed. The toggle is your first and best line of defense.
 
 ## What Data Should Never Touch an LLM
 
-Some things are non-negotiable. Personally Identifiable Information — names, email addresses, phone numbers, IP addresses — should never go into a consumer-grade LLM interface. Not because the model will "leak" it in the next response (though that's a separate concern). Because once data enters a system that trains on user inputs by default, you've lost control of where it ends up.
+Some things are non-negotiable. Personally Identifiable Information – names, email addresses, phone numbers, IP addresses – should never go into a consumer-grade LLM interface. Not because the model will "leak" it in the next response (though that's a separate concern). Because once data enters a system that trains on user inputs by default, you've lost control of where it ends up.
 
 This goes beyond PII. Think about what else lives in a typical research dataset: verbatim responses that mention specific towns, employers, or medical conditions. Crosstabs with small cell sizes that make individuals identifiable. Audio transcripts where a respondent mentions their kid's school.
 
@@ -48,7 +48,7 @@ I see this one a lot. A researcher uploads a raw dataset and says, "Remove all p
 
 Don't do this.
 
-The data has already entered the system. If training is enabled, the raw version — names, emails, and all — has been ingested before the model even processes your anonymization request. Anonymize first, on your own machine, then upload.
+The data has already entered the system. If training is enabled, the raw version – names, emails, and all – has been ingested before the model even processes your anonymization request. Anonymize first, on your own machine, then upload.
 
 ## Enterprise and Education Accounts Are Different (But Still Check)
 
@@ -58,7 +58,7 @@ But here's the thing: tools built on top of those models don't always inherit th
 
 When you're using a market research platform that runs on Claude or GPT behind the scenes, look for a specific clause in the privacy policy. You want to see language like: "We do not use your prompts or your data to train Anthropic or OpenAI models."
 
-If the language is vague — "we take your privacy seriously" without specifics — treat it like a consumer account. Toggle off whatever you can and limit what you enter.
+If the language is vague – "we take your privacy seriously" without specifics – treat it like a consumer account. Toggle off whatever you can and limit what you enter.
 
 Secure Privacy's governance framework for enterprise AI puts it well: the gap isn't malicious intent, it's the speed of AI adoption outpacing governance maturity (Secure Privacy, 2025). Most tools aren't trying to misuse your data. They just haven't built the guardrails yet.
 
@@ -72,4 +72,4 @@ Three things to do this week:
 
 3. Read the privacy policy of any research platform that uses AI under the hood. Look for the word "train." If you don't find a clear denial, proceed accordingly.
 
-A little intentionality goes a long way. The goal isn't paranoia — it's keeping your respondents' data and your clients' trust exactly where they belong.
+A little intentionality goes a long way. The goal isn't paranoia – it's keeping your respondents' data and your clients' trust exactly where they belong.

@@ -54,7 +54,7 @@
   const submissions = {
     contact: { event: 'contact_submit', message: "Thank you! Someone will get back to you in 1-2 business days." },
     waitlist: { event: 'waitlist_submit', message: "You're on the list. I'll write to you when dates are set and when each class opens." },
-    'class-notify': { event: 'class_notify_submit', message: "You're on the list. I'll write to you when this class opens." },
+    'class-notify': { event: 'class_notify_submit', message: "You're on the waiting list. I'll write to you when this class is published or scheduled." },
   };
   const endpoint = document.querySelector('meta[name="mrx-form-endpoint"]')?.content
     || 'https://class-checkout.netlify.app/api/site-interest';

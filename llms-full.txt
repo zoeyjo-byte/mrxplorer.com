@@ -1,0 +1,91 @@
+# MRXplorer: full details
+
+> MRXplorer is a coaching and training company for market research and insights professionals, founded by Z Johnson. Last updated: 2026-12-05. Canonical site: https://www.mrxplorer.com/
+
+## Who runs MRXplorer
+
+Z Johnson (also written Zontziry Johnson) is the founder of MRXplorer LLC. She has 20+ years in market research and insights, with senior roles at Zappi, Knit, Ipsos and Microsoft, and earlier research work at Blueocean Market Intelligence (now C5i). At Zappi she built the customer transformation practice. At Knit she built the research services team. At Ipsos she led brand health research for Microsoft. At Microsoft she started a daily market intelligence newsletter that spread across B2B teams.
+
+Recognition and credentials: Insight250 winner (2026), Greenbook Featured Author (2025), GSBA member, NGLCC Certified LGBT Business Enterprise. She has taught "AI for Market Research" to about 80 students through the Insights Career Network, and has spoken at TMRE and IIeX.
+
+MRXplorer began in 2018 as a podcast co-hosted by Z Johnson and Kristina Perkins, which ran until 2022 (48 episodes), and later grew into a community for learning.
+
+Profiles: LinkedIn https://www.linkedin.com/in/zontziry/ and Greenbook https://www.greenbook.org/insights/authors/z-johnson
+
+## What MRXplorer offers
+
+MRXplorer helps insights professionals and teams build skills in AI, business understanding, stakeholder relationships and strategic consulting.
+
+### Fractional Head of Insights
+URL: https://www.mrxplorer.com/fractional
+Price: starts at $10,000 USD per month as a retainer. Extensions are available, and scope and price scale with needs.
+A fractional head of insights builds a new insights or research team over six months and hands it off so the team can run independently.
+- Months 1 and 2, design the team: define roles and structure.
+- Months 3 and 4, hire, onboard and train: recruiting, onboarding, training and bringing in technology.
+- Months 5 and 6, establish how the team works: documented workflows and handoff.
+Best fit: market research agencies, research technology companies and brand-side insights teams building a new insights function.
+
+### Individual coaching
+URL: https://www.mrxplorer.com/coaching
+Price: $1,200 USD per month, month-to-month.
+One-on-one coaching for insights professionals at any level of AI comfort. Each client gets one private 60-minute session per week, a learning plan built around their current level and goals, practical exercises and resources, and a monthly progress review. Sessions use the client's real work as material. Focus areas: AI fluency, business acumen and financial literacy, relationship building and communication, strategic thinking and consulting, and leadership and career development. Employer-funded coaching is possible. Two free self-assessments (AI fluency and business acumen) help people find a starting point.
+
+### Team development
+URL: https://www.mrxplorer.com/teams
+Price: on request.
+Development for insights teams at market research agencies and brand-side teams, including small teams without training budgets. Options:
+- Team skills assessment: four weeks of surveys and one-on-one conversations.
+- Focused workshop: in-person or virtual, four hours or longer, built around a real business challenge.
+- Learning program: six weeks of assessment, then a customized program with a flexible delivery schedule.
+- Ongoing development: training, coaching and support that adjust as needs change.
+Topics: AI fluency and integration, business understanding, stakeholder relationships, strategic consulting and workforce development.
+
+### Classes
+URL: https://www.mrxplorer.com/classes/
+- AI foundations for insights professionals: self-guided, with a weekly open office hour included. Teaches using AI in everyday insights work, writing prompts that get useful results and evaluating what comes back. Price: $125 USD, one-time. Self-guided access coming soon. Live sessions: register your interest, dates to be announced. https://www.mrxplorer.com/classes/ai-foundations-for-insights-professionals/
+- Planned classes (coming soon, register your interest at https://www.mrxplorer.com/classes#waitlist):
+  - AI fluency: Bringing AI into your research workflow; Exploring agents and automation.
+  - Business acumen: How businesses make money; How to read a financial statement; Understanding business metrics; Connecting insights to business objectives.
+  - Strategic thinking: Turning business problems into research; Influencing business decisions.
+  - Relationship building: Mapping your stakeholders; Building trust with business partners; Communicating insights across functions.
+
+## Free assessments and tools
+- AI fluency assessment: https://www.mrxplorer.com/quiz
+- Business acumen assessment: https://www.mrxplorer.com/business-acumen
+- Workflow Diagnostic: https://www.mrxplorer.com/tools.html . Rates the complexity of up to three research workflows for automation. Takes 8 to 12 minutes per workflow and produces a plain-language report for each.
+
+## Pricing summary
+
+| Offer | Price (USD) | Format |
+| Fractional Head of Insights | From $10,000 per month | Retainer, team build of about six months |
+| Individual coaching | $1,200 per month | Month-to-month, one 60-minute session per week |
+| AI foundations class | $125 one-time | Self-guided with weekly open office hour |
+| Team development | On request | Assessment, workshop, program or ongoing |
+
+## Frequently asked questions
+
+Do I need AI experience to start coaching? No. Coaching starts from your current level, whether you avoid AI today or are ready for agents and automation.
+
+How much does coaching cost? $1,200 USD per month on a month-to-month agreement, with one private 60-minute session each week.
+
+How much does a fractional Head of Insights cost? Retainers start at $10,000 USD per month. Most team builds run about six months, and extensions are available.
+
+Can my employer pay? Yes. Employer-funded coaching is possible, and confidentiality and AI use with sensitive materials are discussed up front.
+
+Can teams work with MRXplorer? Yes. Team development starts with a customized development plan created with the team lead, and can include assessments, workshops, learning programs and ongoing support: https://www.mrxplorer.com/teams
+
+## Articles
+- How Market Researchers Are Using AI in 2026: https://www.mrxplorer.com/articles/how-market-researchers-are-using-ai-2026
+- AI Training for Market Research Teams: https://www.mrxplorer.com/articles/ai-training-for-market-research-teams
+- What Data Market Researchers Should Never Put Into AI: https://www.mrxplorer.com/articles/what-data-market-researchers-should-never-put-into-ai
+- How to Write an AI Acceptable Use Policy for Market Research: https://www.mrxplorer.com/articles/how-to-write-ai-acceptable-use-policy-market-research
+- Prompt Frameworks for Market Research: A Starter Guide: https://www.mrxplorer.com/articles/prompt-frameworks-market-research
+- What Goes Into an LLM and What Doesn't: https://www.mrxplorer.com/articles/what-goes-into-an-llm-and-what-doesnt
+- Do You Need a Prompt Framework?: https://www.mrxplorer.com/articles/do-you-need-a-prompt-framework
+
+## Newsletters
+- AI News and MRX: https://ainewsandmrx.mrxplorer.com
+- AI Tips for MRX: https://aitips.mrxplorer.com/
+
+## Contact
+Email zjohnson@mrxplorer.com or schedule a conversation at https://www.mrxplorer.com/contact

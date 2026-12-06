@@ -15,6 +15,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB3GBL2RQ0"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js', new Date());gtag('config','G-TB3GBL2RQ0');</script>
   {% include rebuild-head.html %}
+  {% if page.schema %}{% include {{ page.schema }} %}{% endif %}
 </head>
 <body class="mrx-page">
   {% include rebuild-header.html %}

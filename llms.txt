@@ -1,25 +1,39 @@
 # MRXplorer
 
-> MRXplorer provides fractional insights leadership, team training, and individual coaching on AI, business acumen, relationships, and strategic thinking. Work with Z Johnson, a 2026 Insight250 winner with more than 20 years in insights. Coaching costs $1,200 USD per month, with one private 60-minute session each week on a month-to-month basis.
+> MRXplorer is a coaching and training company for market research and insights professionals, founded by Z Johnson (Zontziry Johnson), a 2026 Insight250 winner with 20+ years in insights. It offers a Fractional Head of Insights ($10,000 USD per month starting retainer), one-on-one insights skills coaching ($1,200 USD per month, one 60-minute session each week), team training and development, and classes on AI fluency and business acumen.
 
-## Coaching
-- [Fractional Head of Insights](https://www.mrxplorer.com/fractional)
-- [Team development](https://www.mrxplorer.com/teams)
-- [Classes and waitlist](https://www.mrxplorer.com/classes/)
-- [Individual coaching with Z](https://www.mrxplorer.com/coaching): goals, scope, pricing, and introductory conversation
+MRXplorer helps insights professionals and teams build skills in AI, business understanding, stakeholder relationships and strategic consulting. Clients include market research agencies, research technology companies and brand-side insights teams. Last updated: 2026-12-05.
+
+## Offerings
+
+- [Fractional Head of Insights](https://www.mrxplorer.com/fractional): Build a new insights team in six months, from defining roles and hiring to training, documentation and handoff. Starts at $10,000 USD per month as a retainer. Extensions available.
+- [Individual coaching](https://www.mrxplorer.com/coaching): One-on-one coaching on AI fluency, business acumen, relationships, strategic thinking and career development. $1,200 USD per month, month-to-month, one private 60-minute session each week.
+- [Team development](https://www.mrxplorer.com/teams): Team skills assessment, focused workshops, learning programs and ongoing development for insights teams. Pricing on request.
+- [Classes](https://www.mrxplorer.com/classes/): Classes for insights professionals in four areas: AI fluency, business acumen, strategic thinking and relationship building. Most are coming soon.
+- [AI foundations for insights professionals](https://www.mrxplorer.com/classes/ai-foundations-for-insights-professionals/): Self-guided class on using AI in everyday insights work, writing prompts that get useful results, getting more from large language models and evaluating AI outputs. Includes a weekly open office hour. $125 USD, one-time. Self-guided access coming soon. Live sessions: register your interest, dates to be announced.
+
+## Assessments and tools
+
+- [AI fluency assessment](https://www.mrxplorer.com/quiz): Free self-assessment of AI skills for insights professionals.
+- [Business acumen assessment](https://www.mrxplorer.com/business-acumen): Free self-assessment of business understanding for insights professionals.
+- [Workflow Diagnostic](https://www.mrxplorer.com/tools.html): Free tool that rates the complexity of up to three research workflows for automation, with a plain-language report for each.
+
+## Articles
+
+- [How Market Researchers Are Using AI in 2026](https://www.mrxplorer.com/articles/how-market-researchers-are-using-ai-2026)
+- [AI Training for Market Research Teams](https://www.mrxplorer.com/articles/ai-training-for-market-research-teams)
+- [What Data Market Researchers Should Never Put Into AI](https://www.mrxplorer.com/articles/what-data-market-researchers-should-never-put-into-ai)
+- [How to Write an AI Acceptable Use Policy for Market Research](https://www.mrxplorer.com/articles/how-to-write-ai-acceptable-use-policy-market-research)
+- [Prompt Frameworks for Market Research: A Starter Guide](https://www.mrxplorer.com/articles/prompt-frameworks-market-research)
+- [What Goes Into an LLM and What Doesn't](https://www.mrxplorer.com/articles/what-goes-into-an-llm-and-what-doesnt)
+- [Do You Need a Prompt Framework?](https://www.mrxplorer.com/articles/do-you-need-a-prompt-framework)
 
 ## About
-- [About Z Johnson](https://www.mrxplorer.com/about): coach background — Microsoft research director, Ipsos, Course5, insights-tech leadership
-- [Contact](https://www.mrxplorer.com/contact): booking and inquiries
 
-## Resources
-- [Free tools](https://www.mrxplorer.com/tools): Workflow Diagnostic — free automation-complexity assessment for research teams
-- [Articles](https://www.mrxplorer.com/articles): practical guides on AI for market research
-  - [How Market Researchers Are Actually Using AI in 2026](https://www.mrxplorer.com/articles/how-market-researchers-are-using-ai-2026)
-  - [AI Training for Market Research Teams](https://www.mrxplorer.com/articles/ai-training-for-market-research-teams)
-  - [What Data Should Market Researchers Never Put Into an AI Tool?](https://www.mrxplorer.com/articles/what-data-market-researchers-should-never-put-into-ai)
-  - [How to Write an AI Acceptable-Use Policy](https://www.mrxplorer.com/articles/how-to-write-ai-acceptable-use-policy-market-research)
-  - [Prompt Frameworks for Market Research](https://www.mrxplorer.com/articles/prompt-frameworks-market-research)
-  - [What Goes Into an LLM — and What Doesn't](https://www.mrxplorer.com/articles/what-goes-into-an-llm-and-what-doesnt)
-  - [Do You Need a Prompt Framework Like RACE, RTF, or COSTAR?](https://www.mrxplorer.com/articles/do-you-need-a-prompt-framework)
-- [Newsletters](https://www.mrxplorer.com/newsletter): AI News and MRX (weekly AI news for MRX) and AI Tips for MRX (weekly practical tip)
+- [About Z Johnson](https://www.mrxplorer.com/about): Background, credentials, recognition and teaching.
+- [Contact](https://www.mrxplorer.com/contact): Schedule a conversation about coaching, team development or fractional leadership.
+
+## Optional
+
+- [Newsletters](https://www.mrxplorer.com/newsletter): AI News and MRX (weekly AI news for researchers) and AI Tips for MRX (weekly practical tip).
+- [Full details for language models](https://www.mrxplorer.com/llms-full.txt): Expanded description of every offering, price and frequently asked question.

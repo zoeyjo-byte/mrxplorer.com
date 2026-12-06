@@ -3,6 +3,7 @@ import { Resend } from 'resend';
 
 const topics = ['ai', 'business', 'relationships', 'strategy'];
 const formats = ['self-guided', 'office-hours'];
+const classFormatPreferences = ['self-guided', 'live-virtual', 'both'];
 const interests = ['Fractional leadership', 'Team development', 'Individual coaching', 'Classes', 'Not sure yet'];
 const subjects = {
   contact: 'New MRXplorer contact message',
@@ -36,7 +37,10 @@ function recordFor(data) {
   }
   const classSlug = text(data.classSlug, 100);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(classSlug) || !topics.includes(data.classTopic)) return null;
-  return { ...base, classSlug, classTopic: data.classTopic };
+  const record = { ...base, classSlug, classTopic: data.classTopic };
+  if (data.formatPreference === undefined) return record;
+  if (!classFormatPreferences.includes(data.formatPreference)) return null;
+  return { ...record, formatPreference: data.formatPreference };
 }
 
 export function createInterestHandler({ store, send, extraOrigin }) {

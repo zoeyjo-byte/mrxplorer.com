@@ -3,16 +3,24 @@
   <h1>{{ page.class_title | escape }}</h1>
   <p>Coming soon</p>
   {% if page.intro %}<p>{{ page.intro | escape }}</p>
-  <p>Self-guided, with open office hours planned.</p>{% endif %}
+  {% unless page.ai_foundations_details %}<p>Self-guided, with open office hours planned.</p>{% endunless %}{% endif %}
 </div></section>
+{% if page.ai_foundations_details %}
+{% include ai-foundations-content.html %}
+{% endif %}
 <section class="mrx-section mrx-tint"><div class="mrx-width">
-  <h2>Notify me</h2>
-  <p>I’ll email you when this class opens.</p>
+  <h2>Join the waiting list</h2>
+  <p>Complete this quick form to join the waiting list and be notified when this class is published or scheduled!</p>
   <form class="mrx-form" method="post" data-form="class-notify" data-class="{{ page.class_slug | escape }}" data-topic="{{ page.topic | escape }}">
     <label class="mrx-field">Email<input name="email" type="email" maxlength="320" required autocomplete="email"></label>
-    <p>Topic: {{ page.pathway | escape }}</p>
+    <fieldset>
+      <legend>Which format interests you?</legend>
+      <label><input type="radio" name="formatPreference" value="self-guided" required> Self-guided</label>
+      <label><input type="radio" name="formatPreference" value="live-virtual"> Live virtual</label>
+      <label><input type="radio" name="formatPreference" value="both"> Both</label>
+    </fieldset>
     <label class="mrx-honeypot" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
-    <button class="mrx-btn" type="submit" disabled>Notify me when this class opens</button>
+    <button class="mrx-btn" type="submit" disabled>Join the waiting list</button>
     <p class="mrx-status" role="status" tabindex="-1"></p>
     <noscript><p>Please email <a href="mailto:zjohnson@mrxplorer.com">zjohnson@mrxplorer.com</a> to get in touch.</p></noscript>
   </form>
