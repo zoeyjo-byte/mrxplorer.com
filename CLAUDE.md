@@ -63,7 +63,9 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
   direct linking. The tool is a review aid, not legal advice — the page
   says so, and no purchase or coaching outcome is implied.
 - **Status:** Page created, tools-page card, sitemap entry, and llms.txt
-  listing added on 2026-12-11.
+  listing added on 2026-12-11. Per owner preference, the hero uses two
+  version cards (For Claude / For any other AI, each with its own link and
+  what clicking does) instead of standalone CTA buttons.
 
 ### 2026-12-06 – Consolidate the class catalog and collect waiting-list interest
 
