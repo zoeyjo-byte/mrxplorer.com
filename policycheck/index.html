@@ -111,12 +111,11 @@ canonical: "/policycheck/"
         <h3>Claude (any plan)</h3>
         <ol>
           <li>Click <strong>Get the skill for Claude</strong> above and let <code>policycheck.skill</code> download.</li>
-          <li>In Claude (web or desktop app), open <strong>Settings &rarr; Capabilities</strong> and turn on code execution and file creation if they aren&rsquo;t already.</li>
-          <li>In the same settings area, find the <strong>Skills</strong> section, choose upload, and pick the downloaded <code>policycheck.skill</code> file.</li>
-          <li>Make sure Policycheck shows in your skills list and is toggled on.</li>
-          <li>Start a <em>new</em> conversation and ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> Skills are read when a conversation starts, so an already-open chat won&rsquo;t pick it up.</li>
+          <li>Start a chat with Claude and attach the <code>policycheck.skill</code> file.</li>
+          <li>Ask Claude to create and save the skill — for example: <em>&ldquo;Use this file to create a skill in my Claude account named Policycheck. Set it up so you use it automatically whenever I ask you to review a research platform&rsquo;s policies.&rdquo;</em> Claude handles the skill setup for you — no settings menus required.</li>
+          <li>Once Claude confirms the skill is saved, ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></li>
         </ol>
-        <p>Claude sees the skill&rsquo;s description and uses it automatically when you ask about a platform&rsquo;s policies — you don&rsquo;t need to name the skill every time.</p>
+        <p>Claude sees the skill&rsquo;s description and uses it automatically when you ask about a platform&rsquo;s policies — you don&rsquo;t need to name the skill every time. If Claude asks you to enable code execution or file creation first, agree and retry.</p>
       </article>
       <article class="mrx-card">
         <h3>ChatGPT (Plus or higher)</h3>
