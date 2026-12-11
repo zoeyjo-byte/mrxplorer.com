@@ -17,6 +17,7 @@ MRXplorer helps insights professionals and teams build skills in AI, business un
 - [AI fluency assessment](https://www.mrxplorer.com/quiz): Free self-assessment of AI skills for insights professionals.
 - [Business acumen assessment](https://www.mrxplorer.com/business-acumen): Free self-assessment of business understanding for insights professionals.
 - [Workflow Diagnostic](https://www.mrxplorer.com/tools.html): Free tool that rates the complexity of up to three research workflows for automation, with a plain-language report for each.
+- [Policycheck](https://www.mrxplorer.com/policycheck/): Free skill that turns any AI assistant into a reviewer of a research platform's privacy policy, terms, and consent flow, producing sourced red flags, verdicts per use case, and questions for the vendor. Packaged skill for Claude plus a paste-in version for any other LLM. A review aid, not legal advice.
 
 ## Articles
 

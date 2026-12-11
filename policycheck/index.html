@@ -1,0 +1,111 @@
+---
+layout: "rebuild"
+title: "Policycheck — free research platform policy review for AI assistants - MRXplorer"
+description: "Free Policycheck skill: turn any AI assistant into a research platform policy reviewer. Get sourced red flags, verdicts per use case, and questions to send the vendor. For Claude and any other LLM."
+canonical: "/policycheck/"
+---
+<section class="mrx-section mrx-hero">
+  <div class="mrx-width">
+    <p class="mrx-kicker">FREE TOOL</p>
+    <h1>Is that research platform actually safe to use?</h1>
+    <p>
+      Policycheck turns any AI assistant into a careful reviewer of privacy policies, terms, and
+      consent flows. Before you put participants, clients, or recordings into a new tool, get a
+      sourced list of red flags, a verdict for your use case, and questions to send the vendor.
+    </p>
+    <div class="mrx-actions">
+      <a href="/assets/policycheck.skill" class="mrx-btn">Get the skill for Claude</a>
+      <a href="/assets/policycheck.md" class="mrx-btn">Copy the version for any other AI</a>
+    </div>
+    <p>A review aid, not legal advice. Always recheck the live documents — policies change.</p>
+  </div>
+</section>
+<section class="mrx-section mrx-tint">
+  <div class="mrx-width">
+    <h2>What you get from a run</h2>
+    <p>Run it on a tool, app, AI service, or research platform and ask your assistant to be specific and sourced.</p>
+    <div class="mrx-grid cols-2">
+      <article class="mrx-card">
+        <h3>Sourced red flags</h3>
+        <p>
+          Findings from the privacy policy, terms, acceptable use policy, and any recording,
+          biometric, or participant pages — each with a severity rating and a citation, so you can
+          verify it yourself. Nothing is filled in from memory.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>A verdict for your use case</h3>
+        <p>
+          Plain-language judgments for personal exploration, internal non-sensitive work, client
+          confidential work, and live participants — so &ldquo;fine for me, risky for my
+          respondents&rdquo; is easy to see.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>The consent-flow reality check</h3>
+        <p>
+          What users actually click matters more than what the documents say. Policycheck compares
+          the consent screen — what is bundled, what the defaults are — against what the policies
+          promise.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>Questions to send the vendor</h3>
+        <p>
+          A short list of pointed questions about AI training, biometrics, retention, and data
+          sharing, plus a list of everything that could not be verified so you know what to ask
+          about.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="mrx-section">
+  <div class="mrx-width">
+    <h2>What it checks</h2>
+    <p>
+      Fourteen areas that matter when participants, clients, or recordings are involved, including:
+    </p>
+    <ul class="mrx-list">
+      <li>AI training on your content — default settings, opt-out routes, and exceptions</li>
+      <li>Biometrics and derived data — face geometry, voiceprints, emotion or attention inference</li>
+      <li>Recording and monitoring — what is captured and who can access it</li>
+      <li>Confidentiality — any statement that your inputs are not confidential</li>
+      <li>Sharing — subprocessors, model providers, ad partners, data brokers, and affiliates</li>
+      <li>Retention and deletion — how long data is kept and what deletion actually removes</li>
+      <li>Participant consent — whether the tool could meet informed, specific, withdrawable consent</li>
+      <li>Legal mechanics — acceptance by browsing, unilateral changes, arbitration, liability caps</li>
+    </ul>
+  </div>
+</section>
+<section class="mrx-section mrx-tint">
+  <div class="mrx-width">
+    <h2>Pick your version</h2>
+    <div class="mrx-grid cols-2">
+      <article class="mrx-card">
+        <h3>For Claude</h3>
+        <p>
+          Download the packaged skill and upload it in Claude&rsquo;s settings (Settings &rarr;
+          Capabilities &rarr; Skills). Then just ask: <em>&ldquo;Run policycheck on
+          [platform name].&rdquo;</em>
+        </p>
+        <a href="/assets/policycheck.skill">Download policycheck.skill &rarr;</a>
+      </article>
+      <article class="mrx-card">
+        <h3>For any other AI assistant</h3>
+        <p>
+          Open the instructions, copy everything, and paste them into a custom GPT, Gem, project,
+          or system prompt — or the top of a new chat. Then ask:
+          <em>&ldquo;Run policycheck on [platform name].&rdquo;</em>
+        </p>
+        <p>
+          If your assistant cannot browse the web, the instructions include a paste-your-own-policy
+          fallback: you gather the policy text, and the assistant reviews only what you pasted,
+          listing everything else as not verified.
+        </p>
+        <a href="/assets/policycheck.md">Open policycheck.md &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+{% include rebuild-closing.html %}

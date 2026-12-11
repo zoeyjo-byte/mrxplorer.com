@@ -35,6 +35,26 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-11 — Policycheck gets a dedicated download page
+
+- **Decision:** The owner-uploaded Policycheck skill files
+  (`assets/policycheck.skill` for Claude, `assets/policycheck.md` for any
+  other LLM) are presented on a dedicated page at `/policycheck/`. The page
+  explains what a run produces (sourced red flags, verdict per use case,
+  consent-flow check, vendor questions), lists key checklist areas, and
+  gives one download/paste card per version. Policycheck is also listed on
+  `tools.html`, in `llms.txt`, and in `sitemap.xml`.
+- **Why:** The article the owner is writing links to the skill; a friendly
+  URL with usage instructions is better than linking the raw files
+  directly.
+- **Constraint:** Uses the `rebuild` layout and `mrx-*` classes to match
+  the current site design. The raw file URLs
+  (`/assets/policycheck.skill`, `/assets/policycheck.md`) stay valid for
+  direct linking. The tool is a review aid, not legal advice — the page
+  says so, and no purchase or coaching outcome is implied.
+- **Status:** Page created, tools-page card, sitemap entry, and llms.txt
+  listing added on 2026-12-11.
+
 ### 2026-12-06 – Consolidate the class catalog and collect waiting-list interest
 
 - **Decision:** Offer 12 planned classes and one business acumen pathway hub. The five retired class URLs are removed without redirects.
