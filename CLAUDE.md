@@ -46,7 +46,15 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
   `tools.html`, in `llms.txt`, and in `sitemap.xml`.
 - **Why:** The article the owner is writing links to the skill; a friendly
   URL with usage instructions is better than linking the raw files
-  directly.
+  directly. Owner later asked for explicit install steps per platform, so
+  the page also explains what each hero button does (download vs. open
+  markdown) and gives step-by-step install instructions for Claude
+  (upload via Settings → Capabilities → Skills), ChatGPT Plus+ (attach the
+  .md to Codex with the owner-supplied verbatim install prompt for
+  `~/.agents/skills/research-platform-policy-review/SKILL.md`), ChatGPT
+  without Codex / generic assistants (paste into project or custom GPT),
+  Gemini (create a Gem with the instructions), and Copilot Studio (paste
+  into agent Instructions, with a license/availability caveat).
 - **Constraint:** Uses the `rebuild` layout and `mrx-*` classes to match
   the current site design. The raw file URLs
   (`/assets/policycheck.skill`, `/assets/policycheck.md`) stay valid for

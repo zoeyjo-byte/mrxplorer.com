@@ -80,30 +80,84 @@ canonical: "/policycheck/"
 </section>
 <section class="mrx-section mrx-tint">
   <div class="mrx-width">
-    <h2>Pick your version</h2>
+    <h2>What happens when you click</h2>
     <div class="mrx-grid cols-2">
       <article class="mrx-card">
-        <h3>For Claude</h3>
+        <h3>&ldquo;Get the skill for Claude&rdquo;</h3>
         <p>
-          Download the packaged skill and upload it in Claude&rsquo;s settings (Settings &rarr;
-          Capabilities &rarr; Skills). Then just ask: <em>&ldquo;Run policycheck on
-          [platform name].&rdquo;</em>
+          Your browser immediately downloads a file called <code>policycheck.skill</code> to your
+          usual Downloads folder. Nothing else opens. Keep the file handy — installing it in
+          Claude means uploading that exact file.
         </p>
-        <a href="/assets/policycheck.skill">Download policycheck.skill &rarr;</a>
       </article>
       <article class="mrx-card">
-        <h3>For any other AI assistant</h3>
+        <h3>&ldquo;Copy the version for any other AI&rdquo;</h3>
         <p>
-          Open the instructions, copy everything, and paste them into a custom GPT, Gem, project,
-          or system prompt — or the top of a new chat. Then ask:
-          <em>&ldquo;Run policycheck on [platform name].&rdquo;</em>
+          The full instructions open in your browser as a plain page of text. From there, select
+          everything and copy it into your AI tool — or save the page as
+          <code>policycheck.md</code> if you plan to attach the file somewhere (ChatGPT&rsquo;s
+          Codex route, below, needs it as a file).
         </p>
-        <p>
-          If your assistant cannot browse the web, the instructions include a paste-your-own-policy
-          fallback: you gather the policy text, and the assistant reviews only what you pasted,
-          listing everything else as not verified.
-        </p>
-        <a href="/assets/policycheck.md">Open policycheck.md &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="mrx-section">
+  <div class="mrx-width">
+    <h2>Installing it, platform by platform</h2>
+    <p>Once installed, you use it the same way everywhere: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></p>
+    <div class="mrx-grid cols-2">
+      <article class="mrx-card">
+        <h3>Claude (any plan)</h3>
+        <ol>
+          <li>Click <strong>Get the skill for Claude</strong> above and let <code>policycheck.skill</code> download.</li>
+          <li>In Claude (web or desktop app), open <strong>Settings &rarr; Capabilities</strong> and turn on code execution and file creation if they aren&rsquo;t already.</li>
+          <li>In the same settings area, find the <strong>Skills</strong> section, choose upload, and pick the downloaded <code>policycheck.skill</code> file.</li>
+          <li>Make sure Policycheck shows in your skills list and is toggled on.</li>
+          <li>Start a <em>new</em> conversation and ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> Skills are read when a conversation starts, so an already-open chat won&rsquo;t pick it up.</li>
+        </ol>
+        <p>Claude sees the skill&rsquo;s description and uses it automatically when you ask about a platform&rsquo;s policies — you don&rsquo;t need to name the skill every time.</p>
+      </article>
+      <article class="mrx-card">
+        <h3>ChatGPT (Plus or higher)</h3>
+        <ol>
+          <li>Save the markdown version: click <strong>Copy the version for any other AI</strong> above and save the page as <code>policycheck.md</code>.</li>
+          <li>In ChatGPT, open <strong>Codex</strong> and attach <code>policycheck.md</code>.</li>
+          <li>Give Codex this prompt, exactly as written:</li>
+        </ol>
+        <blockquote>Install the attached instructions as a personal skill named research-platform-policy-review in ~/.agents/skills/research-platform-policy-review/SKILL.md. Preserve all instructions exactly. Enable implicit invocation and make the skill available across projects.</blockquote>
+        <ol start="4">
+          <li>Ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> The skill is installed once, in your account, and works across projects from then on.</li>
+        </ol>
+      </article>
+      <article class="mrx-card">
+        <h3>ChatGPT without Codex, or any other assistant</h3>
+        <ol>
+          <li>Click <strong>Copy the version for any other AI</strong> above and copy the full instructions.</li>
+          <li>Paste them into whichever place your tool keeps standing instructions: a Project&rsquo;s custom instructions, a custom GPT you build, your custom-instructions settings, or simply the top of a new chat.</li>
+          <li>Start the review with: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></li>
+          <li>If your assistant cannot browse the web, the instructions include a paste-your-own-policy fallback: you gather the policy text yourself, and the assistant reviews only what you pasted, listing everything else as not verified.</li>
+        </ol>
+      </article>
+      <article class="mrx-card">
+        <h3>Gemini</h3>
+        <ol>
+          <li>Click <strong>Copy the version for any other AI</strong> above and copy the full instructions.</li>
+          <li>In Gemini, open <strong>Gems</strong> (from the sidebar, or gem.google.com) and choose <strong>New Gem</strong>.</li>
+          <li>Name it Policycheck and paste the instructions into the <strong>Instructions</strong> field, then save.</li>
+          <li>Open a chat with your new Gem and ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></li>
+          <li>If the Gem can&rsquo;t open the platform&rsquo;s pages itself, follow the paste-your-own-policy fallback in the instructions.</li>
+        </ol>
+      </article>
+      <article class="mrx-card">
+        <h3>Copilot Studio (if you have access)</h3>
+        <ol>
+          <li>Sign in at copilotstudio.microsoft.com and create a new agent (or open one you already have).</li>
+          <li>On the agent&rsquo;s <strong>Overview</strong> page, find the <strong>Instructions</strong> section and select <strong>Edit</strong>.</li>
+          <li>Paste the full Policycheck instructions from the markdown version, replacing any drafted instructions, then <strong>Save</strong>.</li>
+          <li>Test in the test pane with: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> Publish the agent when you&rsquo;re happy with it.</li>
+        </ol>
+        <p>Copilot Studio needs a work or school license, and your organization controls which features are available, so menu names and options can vary. Exact wording may differ slightly between versions.</p>
       </article>
     </div>
   </div>
