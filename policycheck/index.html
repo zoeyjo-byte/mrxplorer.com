@@ -10,48 +10,50 @@ canonical: "/policycheck/"
     <h1>Is that research platform actually safe to use?</h1>
     <p>
       Policycheck turns any AI assistant into a careful reviewer of privacy policies, terms, and
-      consent flows. Before you put participants, clients, or recordings into a new tool, get a
-      sourced list of red flags, a verdict for your use case, and questions to send the vendor.
+      consent flows. Before you put use a new tool, get a list of red flags, a verdict on how strong the platform seems to be for data privacy and security, potential safeguards to implement when using the tool, and questions to consider asking the vendor. 
     </p>
     <div class="mrx-grid cols-2">
       <article class="mrx-card">
-        <h3>For Claude</h3>
+        <h3>For Claude and ChatGPT</h3>
         <p>
           Clicking this link downloads a file called <code>policycheck.skill</code> straight to
-          your Downloads folder. Nothing else opens — keep the file handy, because installing it
-          in Claude means uploading that exact file.
+          your Downloads folder. Then, follow the steps based on which LLM you're using, Claude or ChatGPT.
         </p>
-        <a href="/assets/policycheck.skill">Get the skill for Claude &rarr;</a>
+        <p>Claude: open a new chat, upload the skill, and ask Claude to create a new skill based on the file.<br>
+        When it's done, you can use it by typing /policycheck (enter name of tech platform here) and it will use the skill to check the available documents for that platform.</p>
+        <p>ChatGPT: Go to Settings -> Plugins -> Click the +Add button at the top right -> select Create Plugin.<br>
+        Now upload the skill file you downloaded and ask ChatGPT to create a new skill based on the plugin.<br>
+        When you're done, you can use the Plugin by clicking the + at the bottom of the chat box and select "Policycheck" then enter the name of the tech platform you want to check. Hit enter, and it will run the skill to check the documents available for that platform.</p>
+        <a href="/assets/policycheck.skill">Get the skill &rarr;</a>
       </article>
       <article class="mrx-card">
         <h3>For any other AI assistant</h3>
         <p>
           Clicking this link opens the full instructions in your browser as a plain page of text.
           Select everything and copy it into your AI tool — or save the page as
-          <code>policycheck.md</code> if you plan to attach the file somewhere (ChatGPT&rsquo;s
-          Codex route, below, needs it as a file).
+          <code>policycheck.md</code> if you plan to attach the file somewhere.
         </p>
         <a href="/assets/policycheck.md">Open the version for any other AI &rarr;</a>
       </article>
     </div>
-    <p>A review aid, not legal advice. Always recheck the live documents — policies change.</p>
+    <p><bold>Note:</bold>This is a review aid, not legal advice. Always recheck the live documents — policies change.</p>
   </div>
 </section>
 <section class="mrx-section mrx-tint">
   <div class="mrx-width">
     <h2>What you get from a run</h2>
-    <p>Run it on a tool, app, AI service, or research platform and ask your assistant to be specific and sourced.</p>
+    
     <div class="mrx-grid cols-2">
       <article class="mrx-card">
         <h3>Sourced red flags</h3>
         <p>
           Findings from the privacy policy, terms, acceptable use policy, and any recording,
           biometric, or participant pages — each with a severity rating and a citation, so you can
-          verify it yourself. Nothing is filled in from memory.
+          verify it yourself.
         </p>
       </article>
       <article class="mrx-card">
-        <h3>A verdict for your use case</h3>
+        <h3>A verdict for various use cases</h3>
         <p>
           Plain-language judgments for personal exploration, internal non-sensitive work, client
           confidential work, and live participants — so &ldquo;fine for me, risky for my
@@ -61,15 +63,13 @@ canonical: "/policycheck/"
       <article class="mrx-card">
         <h3>The consent-flow reality check</h3>
         <p>
-          What users actually click matters more than what the documents say. Policycheck compares
-          the consent screen — what is bundled, what the defaults are — against what the policies
-          promise.
+          What users actually click matters more than what the documents say. Policycheck uses the in-app browser in Claude and ChatGPT to compare the consent screen — what is bundled, what the defaults are — against what the policies promise.
         </p>
       </article>
       <article class="mrx-card">
-        <h3>Questions to send the vendor</h3>
+        <h3>Questions to consider asking the vendor</h3>
         <p>
-          A short list of pointed questions about AI training, biometrics, retention, and data
+          A short list of questions about AI training, biometrics, retention, and data
           sharing, plus a list of everything that could not be verified so you know what to ask
           about.
         </p>
