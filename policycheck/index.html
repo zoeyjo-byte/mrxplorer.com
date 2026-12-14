@@ -10,21 +10,23 @@ canonical: "/policycheck/"
     <h1>Is that research platform actually safe to use?</h1>
     <p>
       Policycheck turns any AI assistant into a careful reviewer of privacy policies, terms, and
-      consent flows. Before you put use a new tool, get a list of red flags, a verdict on how strong the platform seems to be for data privacy and security, potential safeguards to implement when using the tool, and questions to consider asking the vendor. 
+      consent flows. Before you put participants, clients, or recordings into a new tool, get a
+      list of red flags, a verdict on how strong the platform seems to be for data privacy and
+      security, potential safeguards to implement when using the tool, and questions to consider
+      asking the vendor.
     </p>
     <div class="mrx-grid cols-2">
       <article class="mrx-card">
         <h3>For Claude and ChatGPT</h3>
         <p>
           Clicking this link downloads a file called <code>policycheck.skill</code> straight to
-          your Downloads folder. Then, follow the steps based on which LLM you're using, Claude or ChatGPT.
+          your Downloads folder. Then follow the steps for Claude or ChatGPT below.
         </p>
-        <p>Claude: open a new chat, upload the skill, and ask Claude to create a new skill based on the file.<br>
-        When it's done, you can use it by typing /policycheck (enter name of tech platform here) and it will use the skill to check the available documents for that platform.</p>
-        <p>ChatGPT: Go to Settings -> Plugins -> Click the +Add button at the top right -> select Create Plugin.<br>
-        Now upload the skill file you downloaded and ask ChatGPT to create a new skill based on the plugin.<br>
-        When you're done, you can use the Plugin by clicking the + at the bottom of the chat box and select "Policycheck" then enter the name of the tech platform you want to check. Hit enter, and it will run the skill to check the documents available for that platform.</p>
         <a href="/assets/policycheck.skill">Get the skill &rarr;</a>
+        <p class="mrx-proof">Some upload flows prefer a standard zip.
+          <a href="/assets/policycheck.zip">policycheck.zip</a> is the same skill packaged as a
+          folder.
+        </p>
       </article>
       <article class="mrx-card">
         <h3>For any other AI assistant</h3>
@@ -36,94 +38,34 @@ canonical: "/policycheck/"
         <a href="/assets/policycheck.md">Open the version for any other AI &rarr;</a>
       </article>
     </div>
-    <p><bold>Note:</bold>This is a review aid, not legal advice. Always recheck the live documents — policies change.</p>
+    <p><strong>Note:</strong> This is a review aid, not legal advice. Always recheck the live documents — policies change.</p>
   </div>
 </section>
 <section class="mrx-section mrx-tint">
   <div class="mrx-width">
-    <h2>What you get from a run</h2>
-    
+    <h2>Install it, step by step</h2>
     <div class="mrx-grid cols-2">
       <article class="mrx-card">
-        <h3>Sourced red flags</h3>
-        <p>
-          Findings from the privacy policy, terms, acceptable use policy, and any recording,
-          biometric, or participant pages — each with a severity rating and a citation, so you can
-          verify it yourself.
-        </p>
-      </article>
-      <article class="mrx-card">
-        <h3>A verdict for various use cases</h3>
-        <p>
-          Plain-language judgments for personal exploration, internal non-sensitive work, client
-          confidential work, and live participants — so &ldquo;fine for me, risky for my
-          respondents&rdquo; is easy to see.
-        </p>
-      </article>
-      <article class="mrx-card">
-        <h3>The consent-flow reality check</h3>
-        <p>
-          What users actually click matters more than what the documents say. Policycheck uses the in-app browser in Claude and ChatGPT to compare the consent screen — what is bundled, what the defaults are — against what the policies promise.
-        </p>
-      </article>
-      <article class="mrx-card">
-        <h3>Questions to consider asking the vendor</h3>
-        <p>
-          A short list of questions about AI training, biometrics, retention, and data
-          sharing, plus a list of everything that could not be verified so you know what to ask
-          about.
-        </p>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="mrx-section">
-  <div class="mrx-width">
-    <h2>What it checks</h2>
-    <p>
-      Fourteen areas that matter when participants, clients, or recordings are involved, including:
-    </p>
-    <ul class="mrx-list">
-      <li>AI training on your content — default settings, opt-out routes, and exceptions</li>
-      <li>Biometrics and derived data — face geometry, voiceprints, emotion or attention inference</li>
-      <li>Recording and monitoring — what is captured and who can access it</li>
-      <li>Confidentiality — any statement that your inputs are not confidential</li>
-      <li>Sharing — subprocessors, model providers, ad partners, data brokers, and affiliates</li>
-      <li>Retention and deletion — how long data is kept and what deletion actually removes</li>
-      <li>Participant consent — whether the tool could meet informed, specific, withdrawable consent</li>
-      <li>Legal mechanics — acceptance by browsing, unilateral changes, arbitration, liability caps</li>
-    </ul>
-  </div>
-</section>
-<section class="mrx-section">
-  <div class="mrx-width">
-    <h2>Installing it, platform by platform</h2>
-    <p>Once installed, you use it the same way everywhere: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></p>
-    <div class="mrx-grid cols-2">
-      <article class="mrx-card">
-        <h3>Claude (any plan)</h3>
+        <h3>Claude</h3>
         <ol>
-          <li>Click <strong>Get the skill for Claude</strong> above and let <code>policycheck.skill</code> download.</li>
-          <li>Start a chat with Claude and attach the <code>policycheck.skill</code> file.</li>
-          <li>Ask Claude to create and save the skill — for example: <em>&ldquo;Use this file to create a skill in my Claude account named Policycheck. Set it up so you use it automatically whenever I ask you to review a research platform&rsquo;s policies.&rdquo;</em> Claude handles the skill setup for you — no settings menus required.</li>
-          <li>Once Claude confirms the skill is saved, ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em></li>
+          <li>Click <strong>Get the skill</strong> above and let <code>policycheck.skill</code> download.</li>
+          <li>Open a new chat with Claude and upload the skill file.</li>
+          <li>Ask Claude to create a new skill based on the file.</li>
+          <li>When it&rsquo;s done, use it by typing <code>/policycheck</code> followed by the name of the tech platform — for example, <code>/policycheck Zoom</code>. Claude will use the skill to check the available documents for that platform.</li>
         </ol>
-        <p>Claude sees the skill&rsquo;s description and uses it automatically when you ask about a platform&rsquo;s policies — you don&rsquo;t need to name the skill every time. If Claude asks you to enable code execution or file creation first, agree and retry.</p>
+        <p>You can also just ask in plain language: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> Once the skill is saved in your account, Claude sees its description and picks it up automatically whenever you ask about a platform&rsquo;s policies.</p>
       </article>
       <article class="mrx-card">
-        <h3>ChatGPT (Plus or higher)</h3>
+        <h3>ChatGPT</h3>
         <ol>
-          <li>Save the markdown version: click <strong>Open the version for any other AI</strong> above and save the page as <code>policycheck.md</code>.</li>
-          <li>In ChatGPT, open <strong>Codex</strong> and attach <code>policycheck.md</code>.</li>
-          <li>Give Codex this prompt, exactly as written:</li>
-        </ol>
-        <blockquote>Install the attached instructions as a personal skill named research-platform-policy-review in ~/.agents/skills/research-platform-policy-review/SKILL.md. Preserve all instructions exactly. Enable implicit invocation and make the skill available across projects.</blockquote>
-        <ol start="4">
-          <li>Ask: <em>&ldquo;Run policycheck on [platform name].&rdquo;</em> The skill is installed once, in your account, and works across projects from then on.</li>
+          <li>Click <strong>Get the skill</strong> above and let the file download.</li>
+          <li>In ChatGPT, go to <strong>Settings &rarr; Plugins</strong> and click the <strong>+ Add</strong> button at the top right, then select <strong>Create Plugin</strong>.</li>
+          <li>Upload the skill file you downloaded and ask ChatGPT to create a new skill based on the plugin.</li>
+          <li>To use it, click the <strong>+</strong> at the bottom of the chat box and select <strong>Policycheck</strong>, then enter the name of the tech platform you want to check. Hit enter, and ChatGPT will run the skill to check the documents available for that platform.</li>
         </ol>
       </article>
       <article class="mrx-card">
-        <h3>ChatGPT without Codex, or any other assistant</h3>
+        <h3>Any other assistant</h3>
         <ol>
           <li>Click <strong>Open the version for any other AI</strong> above and copy the full instructions.</li>
           <li>Paste them into whichever place your tool keeps standing instructions: a Project&rsquo;s custom instructions, a custom GPT you build, your custom-instructions settings, or simply the top of a new chat.</li>
@@ -152,6 +94,62 @@ canonical: "/policycheck/"
         <p>Copilot Studio needs a work or school license, and your organization controls which features are available, so menu names and options can vary. Exact wording may differ slightly between versions.</p>
       </article>
     </div>
+  </div>
+</section>
+<section class="mrx-section">
+  <div class="mrx-width">
+    <h2>What you get from a run</h2>
+    <div class="mrx-grid cols-2">
+      <article class="mrx-card">
+        <h3>Sourced red flags</h3>
+        <p>
+          Findings from the privacy policy, terms, acceptable use policy, and any recording,
+          biometric, or participant pages — each with a severity rating and a citation, so you can
+          verify it yourself.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>A verdict for various use cases</h3>
+        <p>
+          Plain-language judgments for personal exploration, internal non-sensitive work, client
+          confidential work, and live participants — so &ldquo;fine for me, risky for my
+          respondents&rdquo; is easy to see.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>The consent-flow reality check</h3>
+        <p>
+          What users actually click matters more than what the documents say. Policycheck uses the
+          in-app browser in Claude and ChatGPT to compare the consent screen — what is bundled,
+          what the defaults are — against what the policies promise.
+        </p>
+      </article>
+      <article class="mrx-card">
+        <h3>Questions to consider asking the vendor</h3>
+        <p>
+          A short list of questions about AI training, biometrics, retention, and data sharing,
+          plus a list of everything that could not be verified so you know what to ask about.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="mrx-section mrx-tint">
+  <div class="mrx-width">
+    <h2>What it checks</h2>
+    <p>
+      Fourteen areas that matter when participants, clients, or recordings are involved, including:
+    </p>
+    <ul class="mrx-list">
+      <li>AI training on your content — default settings, opt-out routes, and exceptions</li>
+      <li>Biometrics and derived data — face geometry, voiceprints, emotion or attention inference</li>
+      <li>Recording and monitoring — what is captured and who can access it</li>
+      <li>Confidentiality — any statement that your inputs are not confidential</li>
+      <li>Sharing — subprocessors, model providers, ad partners, data brokers, and affiliates</li>
+      <li>Retention and deletion — how long data is kept and what deletion actually removes</li>
+      <li>Participant consent — whether the tool could meet informed, specific, withdrawable consent</li>
+      <li>Legal mechanics — acceptance by browsing, unilateral changes, arbitration, liability caps</li>
+    </ul>
   </div>
 </section>
 {% include rebuild-closing.html %}

@@ -65,7 +65,14 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 - **Status:** Page created, tools-page card, sitemap entry, and llms.txt
   listing added on 2026-12-11. Per owner preference, the hero uses two
   version cards (For Claude / For any other AI, each with its own link and
-  what clicking does) instead of standalone CTA buttons.
+  what clicking does) instead of standalone CTA buttons. On 2026-12-14 the
+  owner rewrote the ChatGPT install flow (Settings → Plugins → + Add →
+  Create Plugin → upload the skill file; invoke via the + menu in the chat
+  box), replacing the earlier Codex prompt flow, and uploaded
+  `assets/policycheck.zip` (folder `research-platform-policy-review/SKILL.md`)
+  as a zip alternative. The five install cards were moved to the top of the
+  page, directly under the hero; the Codex card and the separate install
+  section were removed.
 
 ### 2026-12-06 – Consolidate the class catalog and collect waiting-list interest
 
