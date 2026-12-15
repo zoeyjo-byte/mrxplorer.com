@@ -35,6 +35,32 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-15 — Retire the cubes logo everywhere
+
+- **Decision:** The old orange/navy cubes logo no longer appears on the
+  site. Social share images (og:image, twitter:image) on every live page,
+  the AEO Organization schema logo/image in `_includes/site-schema.html`,
+  and the article generator's ImageObject now use the owner-supplied
+  `assets/1200x630social.png` (full new logo on a 1200×630 canvas). Inline
+  logo spots that still showed the old mark — `classes/leaders.html` nav,
+  `404.html`/`iiexna-hello.html` footers, and the two `class-checkout`
+  pages — now use `assets/mrxplorer-logo-purple.png` (full logo with
+  tagline); on the three dark legacy footers it sits in a small white
+  rounded chip for contrast. Favicons were already the three-star SVG
+  everywhere. The rebuild header/footer already used
+  `assets/rebuild/logo.webp`.
+- **Why:** Owner noticed the retired cubes logo was still appearing; tiny
+  usages should use the three-star mark and header/footer should use the
+  full new logo with tagline.
+- **Constraint:** `scripts/generate-articles.mjs` was updated in the same
+  pass so regeneration does not reintroduce the old logo. `_archive/` and
+  the old logo files themselves are untouched — the files
+  (`mrxplorer-logo.png`, `-social`, `-white-text`, `-full.svg`) remain in
+  `assets/` but are unreferenced by live pages.
+- **Status:** Applied across 23 live files on 2026-12-15. Owner may later
+  want a white-text version of the new logo to replace the white-chip
+  treatment on dark legacy footers.
+
 ### 2026-12-11 — Policycheck gets a dedicated download page
 
 - **Decision:** The owner-uploaded Policycheck skill files
