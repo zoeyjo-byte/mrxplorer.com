@@ -40,8 +40,12 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 - **Decision:** The old orange/navy cubes logo no longer appears on the
   site. Social share images (og:image, twitter:image) on every live page,
   the AEO Organization schema logo/image in `_includes/site-schema.html`,
-  and the article generator's ImageObject now use the owner-supplied
-  `assets/1200x630social.png` (full new logo on a 1200×630 canvas). Inline
+  and the article generator's ImageObject now use the opaque
+  `assets/1200x630whitebkgnd.png` (full new logo on a 1200×630 white
+  canvas). The earlier transparent-background card
+  (`assets/1200x630social.png`) is kept in assets but unreferenced — dark
+  social clients rendered the black "MR" poorly on transparent
+  backgrounds. Inline
   logo spots that still showed the old mark — `classes/leaders.html` nav,
   `404.html`/`iiexna-hello.html` footers, and the two `class-checkout`
   pages — now use `assets/mrxplorer-logo-purple.png` (full logo with

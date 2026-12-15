@@ -168,7 +168,7 @@ function articleSchema(article) {
         dateModified: article.dateModified,
         image: {
           '@type': 'ImageObject',
-          url: `${site}/assets/1200x630social.png`,
+          url: `${site}/assets/1200x630whitebkgnd.png`,
           width: 1200,
           height: 630,
         },
