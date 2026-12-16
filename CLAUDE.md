@@ -35,6 +35,21 @@ Two sources of truth drive what's actually for sale and when:
 Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
 **Status**.
 
+### 2026-12-16 — Favicon replaced with sharp three-stars image
+
+- **Decision:** Every favicon reference now points to the owner-supplied
+  `assets/sharp3stars.jpg` (1024×1024 painted three-stars on white),
+  replacing `assets/3-star-favicon.svg`. The old SVG is unreferenced but
+  kept in assets.
+- **Why:** Owner wanted a sharper favicon treatment of the three-star
+  mark.
+- **Constraint:** Swap was mechanical across 21 HTML files plus
+  `_layouts/rebuild.html` (which serves every rebuild-based page); links
+  that declared `type="image/svg+xml"` were updated to
+  `type="image/jpeg"`, and one relative `../../assets/` href was
+  normalized to the absolute path. `_archive/` untouched.
+- **Status:** Applied on 2026-12-16.
+
 ### 2026-12-15 — Retire the cubes logo everywhere
 
 - **Decision:** The old orange/navy cubes logo no longer appears on the
