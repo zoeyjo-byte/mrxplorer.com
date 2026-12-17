@@ -48,7 +48,11 @@ Most recent first. Each entry: **Decision**, **Why**, **Constraint**,
   that declared `type="image/svg+xml"` were updated to
   `type="image/jpeg"`, and one relative `../../assets/` href was
   normalized to the absolute path. `_archive/` untouched.
-- **Status:** Applied on 2026-12-16.
+- **Status:** Applied on 2026-12-16. On 2026-12-17 a 48×48 derivative
+  (`assets/sharp3stars-48.jpg`, ~1.6KB) was generated with `sips` and all
+  favicon links now point at it; the 1024×1024 original
+  (`assets/sharp3stars.jpg`) stays in assets unreferenced as the source
+  file.
 
 ### 2026-12-15 — Retire the cubes logo everywhere
 
